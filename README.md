@@ -1,2 +1,2 @@
 # Lavori-Python
-In this repositoryI show some python works applied with some data analysis and statistics
+In this repository, I show some python works applied with some data analysis and statistics
